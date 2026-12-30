@@ -1,0 +1,8 @@
+# Ce dossier est public. Seuls la page chiffrée (index.html), les icônes et manifest.json doivent s'y trouver.
+.env
+*.json
+!manifest.json
+page.html
+*.xlsx
+*.xlsb
+*.csv
